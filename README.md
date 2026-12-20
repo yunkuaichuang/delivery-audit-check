@@ -17,4 +17,4 @@ The full method is in [SKILL.md](SKILL.md).
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+AGPL-3.0 — see [LICENSE](LICENSE).
